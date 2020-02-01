@@ -1,20 +1,16 @@
-just for test...
-
 ## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Flypy for fcitx](https://github.com/imaojun/flypy-linux/wiki/flypy-for-Fcitx-Rime)
+* [Flypy for fcitx5](https://github.com/imaojun/flypy-linux/wiki/flypy-for-Fcitx5-Rime)
 
-## Migration Guide
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+
+## 快速开始
+* [小鹤双拼挂接fcitx-rime](https://github.com/imaojun/flypy-linux/wiki/%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC%E6%8C%82%E6%8E%A5fcitx-rime)
+* [小鹤双拼挂接fcitx-rime]](https://github.com/imaojun/flypy-linux/wiki/%E5%B0%8F%E9%B9%A4%E5%8F%8C%E6%8B%BC%E6%8C%82%E6%8E%A5fcitx5-rime)
 
 ## Communication
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ](https://github.com/imaojun/flypy-linux/wiki/FAQ)
+* [Submit an issue](https://github.com/imaojun/flypy-linux/issues/new)
+* [Open a pull request](https://github.com/imaojun/flypy-linux/compare)
 
 ## Information
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/imaojun/flypy-linux/commits/master)
