@@ -1,5 +1,5 @@
 ## English Version
-Welcome to the flypy-linux wiki!
+Welcome to the flypy-linux wiki! Input away from the cloud.
 
 The installation and use of flypy under the RIME and YONG input framework. 
 
