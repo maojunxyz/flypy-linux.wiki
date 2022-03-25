@@ -15,7 +15,7 @@ $ sudo pacman -Rdd librime
 
 编译安装librime和librime-lua插件：
 
-``sh
+```sh
 $ git clone https://github.com/rime/librime.git
 $ cd librime
 $ git checkout 1.5.3  # （注意,在测试时主干版本有问题需要切换到1.5.3,后续可能修复则此步骤非必须）
